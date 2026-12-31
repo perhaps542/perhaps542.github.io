@@ -3,11 +3,7 @@
   text-align: left;
 
   .page-nav {
-    display: flex;
-    align-items: center;
-    justify-content: flex-start;
-    min-height: $pagination-item-size;
-    flex-wrap: wrap;
+    display: block;
 
     .page-number {
       font-family: 'calligraffittiregular';

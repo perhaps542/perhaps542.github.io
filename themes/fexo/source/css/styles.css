@@ -3,3 +3,4 @@
 /*# sourceMappingURL=styles.css.map */
  .pagination{line-height:normal;text-align:center}.pagination .page-nav{display:flex;align-items:center;justify-content:center;min-height:28px;flex-wrap:wrap}.pagination .page-nav .page-number{line-height:28px}.pagination .page-nav .extend{line-height:28px}@media screen and (max-width:767px){.archive-footer{margin-left:-12px;padding-left:12px}}
  .pagination{text-align:left}.pagination .page-nav{justify-content:flex-start}
+ .pagination .page-nav{display:block}
