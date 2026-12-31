@@ -1,10 +1,19 @@
 .pagination {
+  line-height: normal;
+  text-align: center;
+
   .page-nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: $pagination-item-size;
+    flex-wrap: wrap;
+
     .page-number {
       font-family: 'calligraffittiregular';
       font-size: 15px;
       font-weight: bolder;
-      line-height: 33px;
+      line-height: $pagination-item-size;
       display: inline-block;
       width: $pagination-item-size;
       height: $pagination-item-size;
@@ -23,7 +32,7 @@
     }
     .extend {
       font-size: 20px;
-      line-height: 25px;
+      line-height: $pagination-item-size;
       display: inline-block;
       width: $pagination-item-size;
       height: $pagination-item-size;
